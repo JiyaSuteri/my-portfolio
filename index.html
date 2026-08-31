@@ -1,0 +1,1906 @@
+<!DOCTYPE html>
+<html lang="en" class="light-theme">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Primary Meta Tags -->
+  <title>Jiya Suteri | B.Tech CSE (AI &amp; ML) • Developer Portfolio</title>
+  <meta name="title" content="Jiya Suteri | B.Tech CSE (AI &amp; ML) • Developer Portfolio">
+  <meta name="description" content="Portfolio of Jiya Suteri, a Second-Year B.Tech Computer Science Engineering student specializing in AI & ML at Lovely Professional University. Explore software, mobile, IoT, and database projects.">
+  <meta name="author" content="Jiya Suteri">
+  <meta name="keywords" content="Jiya Suteri, CSE Student, AI ML, Lovely Professional University, LPU, Developer Portfolio, C++, Python, IoT, ESP32, React Native, Annadata, Early Career Developer">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F4F7FC">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jiya Suteri | B.Tech CSE (AI &amp; ML) • Developer Portfolio">
+  <meta property="og:description" content="Explore the developer portfolio of Jiya Suteri — Second-Year B.Tech CSE (AI & ML) student at Lovely Professional University. Building practical technology across software, mobile, IoT, and AI.">
+  <meta property="og:url" content="https://github.com/JiyaSuteri">
+  <meta property="og:site_name" content="Jiya Suteri Portfolio">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Jiya Suteri | B.Tech CSE (AI &amp; ML) • Developer Portfolio">
+  <meta property="twitter:description" content="Explore the developer portfolio of Jiya Suteri — Second-Year B.Tech CSE (AI & ML) student at Lovely Professional University.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Fonts: Plus Jakarta Sans (Modern Headings & Body), Space Grotesk (Display), JetBrains Mono (Technical/Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Interactive Background Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Cursor Glow Highlight -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+  <!-- ========================================================================= -->
+  <!-- NAVIGATION BAR                                                            -->
+  <!-- ========================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand" aria-label="Jiya Suteri Portfolio Home">
+        <span class="brand-logo">JIYA<span class="brand-accent">.</span></span>
+        <span class="status-indicator" title="Active Second-Year Student &amp; Builder">
+          <span class="status-dot"></span>
+          <span class="status-text">BUILDING</span>
+        </span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#about" class="nav-link"><span class="nav-num">01.</span>About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link"><span class="nav-num">02.</span>Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link"><span class="nav-num">03.</span>Projects</a></li>
+          <li class="nav-item"><a href="#ecosystem" class="nav-link"><span class="nav-num">04.</span>Matrix</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link"><span class="nav-num">05.</span>Education</a></li>
+          <li class="nav-item"><a href="#journey" class="nav-link"><span class="nav-num">06.</span>Journey</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link"><span class="nav-num">07.</span>Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions (Direct Live Social Links & Resume Trigger) -->
+      <div class="nav-actions">
+        <a href="https://github.com/JiyaSuteri" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline nav-social-btn" title="GitHub Profile">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          <span class="btn-text">GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/jiya-suteri" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline nav-social-btn" title="LinkedIn Profile">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          <span class="btn-text">LinkedIn</span>
+        </a>
+        <a href="mailto:jiya74750@gmail.com" class="btn btn-sm btn-outline nav-social-btn" title="Send Direct Email">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span class="btn-text">Email</span>
+        </a>
+        <button type="button" class="btn btn-sm btn-primary nav-resume-btn" onclick="openResumeModal()" title="View &amp; Download Resume">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <span>Resume</span>
+        </button>
+
+        <!-- Mobile Hamburger Toggle Button -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link"><span class="nav-num">01.</span> About Me</a></li>
+        <li><a href="#skills" class="mobile-nav-link"><span class="nav-num">02.</span> Technical Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link"><span class="nav-num">03.</span> Featured Projects</a></li>
+        <li><a href="#ecosystem" class="mobile-nav-link"><span class="nav-num">04.</span> Multidisciplinary Matrix</a></li>
+        <li><a href="#education" class="mobile-nav-link"><span class="nav-num">05.</span> Education &amp; Academics</a></li>
+        <li><a href="#journey" class="mobile-nav-link"><span class="nav-num">06.</span> Learning Roadmap</a></li>
+        <li><a href="#community" class="mobile-nav-link"><span class="nav-num">07.</span> Community Work</a></li>
+        <li><a href="#contact" class="mobile-nav-link"><span class="nav-num">08.</span> Let's Connect</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-primary btn-block" onclick="openResumeModal()">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line></svg>
+          <span>View &amp; Download Resume</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN CONTENT CONTAINER                                                    -->
+  <!-- ========================================================================= -->
+  <main id="main-content">
+
+    <!-- ======================================================================= -->
+    <!-- SECTION: HERO (FIRST PAGE / WOW MOMENT)                                 -->
+    <!-- ======================================================================= -->
+    <section class="hero-section" id="hero" aria-label="Introduction and Overview">
+      <div class="container hero-grid">
+        
+        <!-- Hero Left: Narrative & Typography -->
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="badge-pulse"></span>
+            <span class="eyebrow-text">B.Tech CSE (AI &amp; ML) • Second-Year Student</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Jiya Suteri</span>.
+          </h1>
+
+          <p class="hero-headline">
+            Building Ideas Into <span class="text-highlight">Practical Technology</span>.
+          </p>
+
+          <p class="hero-description">
+            Second-year Computer Science Engineering student specializing in AI &amp; ML at Lovely Professional University. Focused on mastering core C++ &amp; DSA, building responsive web &amp; mobile apps, engineering IoT embedded systems, and applying machine learning to practical challenges.
+          </p>
+
+          <!-- Hero Action CTAs -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-lg btn-primary hero-btn">
+              <span>Explore My Work</span>
+              <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <button type="button" class="btn btn-lg btn-secondary hero-btn" onclick="openResumeModal()">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              <span>View Resume</span>
+            </button>
+            <a href="mailto:jiya74750@gmail.com" class="btn btn-lg btn-ghost hero-btn">
+              <span>Email Me</span>
+            </a>
+          </div>
+
+          <!-- Academic & Focus Highlights Badge Bar -->
+          <div class="hero-meta-bar">
+            <div class="meta-item">
+              <span class="meta-label">University</span>
+              <span class="meta-value">Lovely Professional University</span>
+            </div>
+            <div class="meta-separator"></div>
+            <div class="meta-item">
+              <span class="meta-label">Program &amp; Standing</span>
+              <span class="meta-value">2025 – 2029 (Second-Year Student)</span>
+            </div>
+            <div class="meta-separator"></div>
+            <div class="meta-item">
+              <span class="meta-label">Academic CGPA</span>
+              <span class="meta-value text-accent">8.76 <small style="font-weight:500; color:var(--text-muted);">(Sem 1: 8.53 • Sem 2: 8.92)</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right: Interactive Digital Workspace Terminal Visual -->
+        <div class="hero-visual">
+          <div class="terminal-window" id="heroTerminal" role="region" aria-label="Interactive Developer Terminal">
+            
+            <!-- Terminal Header -->
+            <div class="terminal-header">
+              <div class="terminal-controls">
+                <span class="control-dot dot-red" title="Close"></span>
+                <span class="control-dot dot-yellow" title="Minimize"></span>
+                <span class="control-dot dot-green" title="Expand"></span>
+              </div>
+              <div class="terminal-title">
+                <svg class="icon-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+                <span>jiyaa@dev: ~/workspace</span>
+              </div>
+              <div class="terminal-tabs">
+                <button class="terminal-tab active" data-tab="live">workspace.sh</button>
+                <button class="terminal-tab" data-tab="config">system.env</button>
+                <button class="terminal-tab" data-tab="stats">stats.json</button>
+              </div>
+            </div>
+
+            <!-- Terminal Body (Live Tab) -->
+            <div class="terminal-body" id="terminalOutput">
+              <div class="terminal-status-bar">
+                <span class="sys-badge">SYSTEM ONLINE</span>
+                <span class="status-pill"><span class="dot-live"></span> STATUS: LEARNING + BUILDING</span>
+                <span class="sys-time" id="terminalTime">18:30:00 IST</span>
+              </div>
+
+              <div class="terminal-lines" id="terminalLines">
+                <div class="t-line"><span class="t-prompt">jiyaa@dev:~$</span> <span class="t-cmd">whoami</span></div>
+                <div class="t-line t-response">Jiya Suteri • Second-Year B.Tech CSE (AI &amp; ML) @ Lovely Professional University</div>
+                
+                <div class="t-line"><span class="t-prompt">jiyaa@dev:~$</span> <span class="t-cmd">current_focus</span></div>
+                <div class="t-line t-response t-highlight">C++ • DSA • Modern Web • IoT / Embedded • AI/ML Fundamentals</div>
+                
+                <div class="t-line"><span class="t-prompt">jiyaa@dev:~$</span> <span class="t-cmd">building</span></div>
+                <div class="t-line t-response t-projects">
+                  <div><span class="t-cyan">01</span> ANNADATA <span class="t-dim">(Mobile Crop Disease Detection App)</span></div>
+                  <div><span class="t-cyan">02</span> Smart Pipeline Leak Localizer <span class="t-dim">(ESP32 IoT &amp; Sensors)</span></div>
+                  <div><span class="t-cyan">03</span> Community Project <span class="t-dim">(Cybersecurity Awareness Outreach)</span></div>
+                </div>
+
+                <div class="t-line"><span class="t-prompt">jiyaa@dev:~$</span> <span class="t-cmd">echo $MISSION</span></div>
+                <div class="t-line t-response t-green">"Build ideas into practical, reliable, and meaningful technology."</div>
+              </div>
+
+              <!-- Interactive CLI Prompt Input -->
+              <div class="terminal-input-row">
+                <label for="cliInput" class="t-prompt-label">jiyaa@dev:~$</label>
+                <input type="text" id="cliInput" class="terminal-input" placeholder="type 'help', 'skills', 'education', 'contact'..." autocomplete="off" spellcheck="false">
+                <span class="terminal-cursor"></span>
+              </div>
+            </div>
+
+            <!-- Terminal Footer Status -->
+            <div class="terminal-footer">
+              <span class="t-hint">Try typing commands &amp; press <kbd>Enter</kbd></span>
+              <span class="t-tag">Node.js / Vanilla ES6+</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 01: ABOUT ME & ENGINEERING PHILOSOPHY                           -->
+    <!-- ======================================================================= -->
+    <section class="section about-section" id="about" aria-label="About Jiya Suteri">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="section-badge">
+            <span class="badge-index">01</span>
+            <span class="badge-title">BACKGROUND &amp; VALUES</span>
+          </div>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <p class="section-subtitle">
+            An engineering journey grounded in continuous learning, curiosity, and building software and hardware that solves real problems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Narrative Left Column -->
+          <div class="about-narrative">
+            <div class="narrative-card">
+              <h3 class="card-title">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                Who I Am
+              </h3>
+              <p>
+                I am a <strong>second-year undergraduate student</strong> pursuing my <strong>Bachelor of Technology in Computer Science and Engineering with a specialization in Artificial Intelligence &amp; Machine Learning</strong> at <strong>Lovely Professional University (LPU), Punjab</strong>.
+              </p>
+              <p>
+                My passion lies at the intersection of logical problem solving and practical implementation. Whether it is architecting modular object-oriented software in C++, designing cross-platform mobile utilities in React Native, wiring hardware sensors to an ESP32 microcontroller, or teaching school students practical cyber hygiene, I approach every technical challenge with curiosity, discipline, and purpose.
+              </p>
+              <p>
+                I believe that strong fundamentals — rigorous data structures, clean code architecture, algorithmic discipline, and system understanding — form the bedrock for creating scalable and intelligent technology.
+              </p>
+            </div>
+
+            <!-- Engineering Philosophy (3 Core Tenets) -->
+            <div class="philosophy-grid">
+              
+              <div class="philosophy-card">
+                <div class="philosophy-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <div class="philosophy-content">
+                  <h4 class="philosophy-title">Disciplined Fundamentals</h4>
+                  <p class="philosophy-desc">Focusing deeply on C++, Object-Oriented Design, and Data Structures before abstracting with frameworks.</p>
+                </div>
+              </div>
+
+              <div class="philosophy-card">
+                <div class="philosophy-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+                </div>
+                <div class="philosophy-content">
+                  <h4 class="philosophy-title">Bridging Code &amp; Hardware</h4>
+                  <p class="philosophy-desc">Pairing software intelligence with physical embedded sensors, microcontrollers, and IoT telemetry.</p>
+                </div>
+              </div>
+
+              <div class="philosophy-card">
+                <div class="philosophy-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </div>
+                <div class="philosophy-content">
+                  <h4 class="philosophy-title">Impact-Driven Technology</h4>
+                  <p class="philosophy-desc">Building applications that address real societal problems — from agricultural leaf disease diagnosis to community digital security.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Quick Facts Profile Card -->
+          <div class="about-sidebar">
+            <div class="quick-facts-card">
+              <div class="facts-header">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+                <h3 class="facts-title">Snapshot</h3>
+              </div>
+
+              <ul class="facts-list">
+                <li class="fact-item">
+                  <span class="fact-label">Degree</span>
+                  <span class="fact-value">B.Tech CSE (AI &amp; ML)</span>
+                </li>
+                <li class="fact-item">
+                  <span class="fact-label">Institution</span>
+                  <span class="fact-value">Lovely Professional University</span>
+                </li>
+                <li class="fact-item">
+                  <span class="fact-label">Standing</span>
+                  <span class="fact-value">Second-Year B.Tech Student (2025–2029)</span>
+                </li>
+                <li class="fact-item">
+                  <span class="fact-label">Cumulative CGPA</span>
+                  <span class="fact-value text-accent">8.76 <small style="font-weight:500; color:var(--text-muted);">(Sem 1: 8.53 • Sem 2: 8.92)</small></span>
+                </li>
+                <li class="fact-item">
+                  <span class="fact-label">Schooling</span>
+                  <span class="fact-value">Army Public School, Pithoragarh</span>
+                </li>
+                <li class="fact-item">
+                  <span class="fact-label">Current Focus</span>
+                  <span class="fact-value">C++, DSA, Web/Mobile, AI/ML</span>
+                </li>
+                <li class="fact-item">
+                  <span class="fact-label">Status</span>
+                  <span class="fact-value"><span class="badge-status-green">Actively Learning &amp; Building</span></span>
+                </li>
+              </ul>
+
+              <div class="facts-footer">
+                <a href="#education" class="facts-link">
+                  <span>View Education Timeline</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 02: TECHNICAL SKILLS                                            -->
+    <!-- ======================================================================= -->
+    <section class="section skills-section" id="skills" aria-label="Technical Skills and Competencies">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="section-badge">
+            <span class="badge-index">02</span>
+            <span class="badge-title">TECHNICAL TOOLKIT</span>
+          </div>
+          <h2 class="section-title">Skills &amp; <span class="text-gradient">Capabilities</span></h2>
+          <p class="section-subtitle">
+            Categorized technical proficiencies across programming languages, web/mobile development, databases, developer tools, hardware, and core computer science concepts.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="skill-filters" role="tablist" aria-label="Skill Categories">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="filter-btn" data-filter="languages" role="tab" aria-selected="false">Languages</button>
+          <button type="button" class="filter-btn" data-filter="web-mobile" role="tab" aria-selected="false">Web &amp; Mobile</button>
+          <button type="button" class="filter-btn" data-filter="database" role="tab" aria-selected="false">Databases</button>
+          <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Platforms</button>
+          <button type="button" class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">Hardware / IoT</button>
+          <button type="button" class="filter-btn" data-filter="core" role="tab" aria-selected="false">Core CS &amp; AI</button>
+        </div>
+
+        <!-- Skills Grid Cards -->
+        <div class="skills-grid" id="skillsGrid">
+          
+          <!-- Category 1: Languages -->
+          <div class="skill-card" data-category="languages">
+            <div class="card-top">
+              <div class="skill-icon-wrap icon-code">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <span class="skill-cat-tag">LANGUAGES</span>
+            </div>
+            <h3 class="skill-group-title">Programming Languages</h3>
+            <p class="skill-group-desc">Core languages used for systems programming, data structures, algorithms, and scripting.</p>
+            <div class="skill-tags">
+              <span class="skill-pill"><span class="pill-dot"></span> C</span>
+              <span class="skill-pill"><span class="pill-dot"></span> C++</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Python</span>
+              <span class="skill-pill"><span class="pill-dot"></span> JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Web & Mobile -->
+          <div class="skill-card" data-category="web-mobile">
+            <div class="card-top">
+              <div class="skill-icon-wrap icon-web">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+              </div>
+              <span class="skill-cat-tag">WEB &amp; MOBILE</span>
+            </div>
+            <h3 class="skill-group-title">Web &amp; Mobile Development</h3>
+            <p class="skill-group-desc">Developing cross-platform mobile apps and responsive, accessible web interfaces.</p>
+            <div class="skill-tags">
+              <span class="skill-pill"><span class="pill-dot"></span> React Native</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Expo SDK</span>
+              <span class="skill-pill"><span class="pill-dot"></span> HTML5</span>
+              <span class="skill-pill"><span class="pill-dot"></span> CSS3</span>
+              <span class="skill-pill"><span class="pill-dot"></span> API Integration</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Databases -->
+          <div class="skill-card" data-category="database">
+            <div class="card-top">
+              <div class="skill-icon-wrap icon-db">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </div>
+              <span class="skill-cat-tag">DATABASES</span>
+            </div>
+            <h3 class="skill-group-title">Database Management</h3>
+            <p class="skill-group-desc">Relational database modeling, query writing, and structured data integrity.</p>
+            <div class="skill-tags">
+              <span class="skill-pill"><span class="pill-dot"></span> PostgreSQL</span>
+              <span class="skill-pill"><span class="pill-dot"></span> DBMS Fundamentals</span>
+              <span class="skill-pill"><span class="pill-dot"></span> SQL Queries</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Schema Design</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Platforms -->
+          <div class="skill-card" data-category="tools">
+            <div class="card-top">
+              <div class="skill-icon-wrap icon-tools">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <span class="skill-cat-tag">TOOLS</span>
+            </div>
+            <h3 class="skill-group-title">Tools &amp; Platforms</h3>
+            <p class="skill-group-desc">Development environments, version control systems, and network simulation utilities.</p>
+            <div class="skill-tags">
+              <span class="skill-pill"><span class="pill-dot"></span> VS Code</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Git</span>
+              <span class="skill-pill"><span class="pill-dot"></span> GitHub</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Cisco Packet Tracer</span>
+            </div>
+          </div>
+
+          <!-- Category 5: Hardware & IoT -->
+          <div class="skill-card" data-category="hardware">
+            <div class="card-top">
+              <div class="skill-icon-wrap icon-hardware">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+              </div>
+              <span class="skill-cat-tag">EMBEDDED / IOT</span>
+            </div>
+            <h3 class="skill-group-title">Hardware &amp; Embedded Systems</h3>
+            <p class="skill-group-desc">Microcontroller programming, sensor integration, relay actuation, and physical telemetry.</p>
+            <div class="skill-tags">
+              <span class="skill-pill"><span class="pill-dot"></span> ESP32 SoC</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Flow Sensors (YF-S201)</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Embedded Systems</span>
+              <span class="skill-pill"><span class="pill-dot"></span> OLED &amp; RTC Modules</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Relays &amp; Actuators</span>
+            </div>
+          </div>
+
+          <!-- Category 6: Core CS & AI -->
+          <div class="skill-card" data-category="core">
+            <div class="card-top">
+              <div class="skill-icon-wrap icon-core">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              </div>
+              <span class="skill-cat-tag">FOUNDATIONS</span>
+            </div>
+            <h3 class="skill-group-title">Core CS &amp; AI Concepts</h3>
+            <p class="skill-group-desc">Theoretical foundations underpinning software design, networking, and intelligent models.</p>
+            <div class="skill-tags">
+              <span class="skill-pill"><span class="pill-dot"></span> Data Structures &amp; Algorithms</span>
+              <span class="skill-pill"><span class="pill-dot"></span> OOP Concepts</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Computer Networks</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Operating Systems</span>
+              <span class="skill-pill"><span class="pill-dot"></span> Software Engineering</span>
+              <span class="skill-pill"><span class="pill-dot"></span> AI &amp; ML Fundamentals</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 03: FEATURED PROJECTS                                           -->
+    <!-- ======================================================================= -->
+    <section class="section projects-section" id="projects" aria-label="Featured Software and Hardware Projects">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="section-badge">
+            <span class="badge-index">03</span>
+            <span class="badge-title">FEATURED WORK</span>
+          </div>
+          <h2 class="section-title">Projects &amp; <span class="text-gradient">Engineered Systems</span></h2>
+          <p class="section-subtitle">
+            Real implementations spanning mobile AI applications, automated IoT hardware controllers, and C++ OOP systems.
+          </p>
+        </div>
+
+        <div class="projects-list">
+          
+          <!-- PROJECT 01: ANNADATA -->
+          <article class="project-card" id="project-annadata">
+            <div class="project-grid">
+              
+              <!-- Project Narrative & Information -->
+              <div class="project-info">
+                <div class="project-header-meta">
+                  <span class="project-num">PROJECT 01</span>
+                  <span class="project-category">Mobile Development • AI/ML • Agriculture</span>
+                </div>
+
+                <h3 class="project-title">ANNADATA</h3>
+                <p class="project-tagline">Crop Disease Detection Application</p>
+
+                <p class="project-desc">
+                  Developed a mobile application for crop disease detection using image-based analysis. Integrated API communication for processing and retrieving detection-related information to provide farmers with accessible visual disease diagnostics and actionable remediation advice.
+                </p>
+
+                <!-- Project Tech Stack -->
+                <div class="project-tech-stack">
+                  <span class="tech-badge">React Native</span>
+                  <span class="tech-badge">Expo</span>
+                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">API Integration</span>
+                  <span class="tech-badge">Mobile UI/UX</span>
+                </div>
+
+                <!-- Key Project Features -->
+                <ul class="project-feature-list">
+                  <li>
+                    <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>Image-Based Disease Detection:</strong> Developed a mobile application for crop disease detection using image-based analysis.</span>
+                  </li>
+                  <li>
+                    <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>Integrated API Communication:</strong> Built seamless network pipeline for processing and retrieving detection-related information.</span>
+                  </li>
+                  <li>
+                    <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>Actionable Remediation:</strong> Delivers diagnostic advisory and practical agricultural mitigation guidance.</span>
+                  </li>
+                </ul>
+
+                <!-- Action Button -->
+                <div class="project-actions">
+                  <button type="button" class="btn btn-primary" onclick="openProjectModal('annadata')">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                    <span>View Architecture</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Project Visual Diagram: Image -> Detection -> Result -->
+              <div class="project-visual">
+                <div class="diagram-box">
+                  <div class="diagram-header">
+                    <span class="diagram-title">System Pipeline Workflow</span>
+                    <span class="diagram-badge">Mobile Flow</span>
+                  </div>
+                  
+                  <div class="flow-pipeline flow-annadata">
+                    
+                    <!-- Step 1: Input -->
+                    <div class="pipeline-step">
+                      <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                      </div>
+                      <div class="step-content">
+                        <span class="step-tag">STEP 01</span>
+                        <h4 class="step-name">Crop Image Capture</h4>
+                        <p class="step-sub">High-res leaf sample via React Native Camera/Gallery</p>
+                      </div>
+                    </div>
+
+                    <div class="pipeline-connector">
+                      <div class="connector-line"></div>
+                      <div class="connector-arrow">▼</div>
+                    </div>
+
+                    <!-- Step 2: Processing & Detection -->
+                    <div class="pipeline-step active-step">
+                      <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></svg>
+                      </div>
+                      <div class="step-content">
+                        <span class="step-tag">STEP 02</span>
+                        <h4 class="step-name">API Processing &amp; Detection</h4>
+                        <p class="step-sub">Symptom classification &amp; pathological analysis</p>
+                      </div>
+                    </div>
+
+                    <div class="pipeline-connector">
+                      <div class="connector-line"></div>
+                      <div class="connector-arrow">▼</div>
+                    </div>
+
+                    <!-- Step 3: Diagnostic Output -->
+                    <div class="pipeline-step">
+                      <div class="step-icon icon-success">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                      </div>
+                      <div class="step-content">
+                        <span class="step-tag">STEP 03</span>
+                        <h4 class="step-name">Diagnosis &amp; Advisory</h4>
+                        <p class="step-sub">Immediate health status + treatment protocol</p>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div class="diagram-footer">
+                    <span>Flow Architecture: React Native • Expo • API Integration</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- PROJECT 02: SMART PIPELINE LEAK LOCALIZER -->
+          <article class="project-card" id="project-leak-localizer">
+            <div class="project-grid">
+              
+              <!-- Project Narrative & Information -->
+              <div class="project-info">
+                <div class="project-header-meta">
+                  <span class="project-num">PROJECT 02</span>
+                  <span class="project-category">IoT • Embedded Systems • Automation</span>
+                </div>
+
+                <h3 class="project-title">Smart Pipeline Leak Localizer</h3>
+                <p class="project-tagline">Automated Flow Differential Detection &amp; Emergency Pump Cutoff</p>
+
+                <p class="project-desc">
+                  Developed an ESP32-based pipeline monitoring system to detect water leakage using multiple flow sensors. Implemented automatic pump shutoff via a relay module when leakage is detected, and integrated an OLED display, buzzer/LED alerts, and an RTC with microSD for data logging.
+                </p>
+
+                <!-- Project Tech Stack -->
+                <div class="project-tech-stack">
+                  <span class="tech-badge">ESP32</span>
+                  <span class="tech-badge">C/C++</span>
+                  <span class="tech-badge">Flow Sensors</span>
+                  <span class="tech-badge">Relay Module</span>
+                  <span class="tech-badge">OLED Display</span>
+                  <span class="tech-badge">RTC (DS3231)</span>
+                  <span class="tech-badge">MicroSD</span>
+                </div>
+
+                <!-- Verified Benchmarks Box -->
+                <div class="benchmark-box">
+                  <div class="benchmark-title">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Verified Hardware Test Benchmarks</span>
+                  </div>
+                  <div class="benchmark-stats">
+                    <div class="b-stat">
+                      <span class="b-num">1.1 – 1.3 s</span>
+                      <span class="b-label">Detection Latency</span>
+                    </div>
+                    <div class="b-divider"></div>
+                    <div class="b-stat">
+                      <span class="b-num">1.7 – 1.9 s</span>
+                      <span class="b-label">Total Pump Cutoff Time</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Action Button -->
+                <div class="project-actions">
+                  <button type="button" class="btn btn-primary" onclick="openProjectModal('pipeline')">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                    <span>View System Diagram</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Project Visual Diagram: Hardware Signal Flow -->
+              <div class="project-visual">
+                <div class="diagram-box">
+                  <div class="diagram-header">
+                    <span class="diagram-title">Hardware Telemetry Architecture</span>
+                    <span class="diagram-badge">Embedded Flow</span>
+                  </div>
+
+                  <div class="hardware-flow-grid">
+                    
+                    <!-- Section 1: Sensors -->
+                    <div class="hw-node">
+                      <div class="hw-node-header">
+                        <span class="hw-tag">STAGE 01: SENSING</span>
+                        <span class="hw-status">Online</span>
+                      </div>
+                      <div class="sensors-row">
+                        <span class="sensor-chip">Flow Sensor 1</span>
+                        <span class="flow-arrow">&rarr;</span>
+                        <span class="sensor-chip">Flow Sensor 2</span>
+                        <span class="flow-arrow">&rarr;</span>
+                        <span class="sensor-chip">Flow Sensor 3</span>
+                      </div>
+                      <span class="hw-node-sub">Hall-effect turbine pulse counters monitoring flow rates</span>
+                    </div>
+
+                    <div class="hw-connector-down">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+                      <span>Differential Signal Analysis</span>
+                    </div>
+
+                    <!-- Section 2: ESP32 Logic -->
+                    <div class="hw-node node-controller">
+                      <div class="hw-node-header">
+                        <span class="hw-tag">STAGE 02: MICROCONTROLLER</span>
+                        <span class="hw-status text-cyan">ESP32 Core</span>
+                      </div>
+                      <div class="hw-title-row">
+                        <svg class="icon-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+                        <h4>Differential Threshold &amp; Cutoff Logic</h4>
+                      </div>
+                      <div class="hw-sub-peripherals">
+                        <span>OLED SSD1306</span>
+                        <span>DS3231 RTC</span>
+                        <span>MicroSD Logger</span>
+                      </div>
+                    </div>
+
+                    <div class="hw-connector-down">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+                      <span>Trigger Relay Cutoff</span>
+                    </div>
+
+                    <!-- Section 3: Actuator Cutoff -->
+                    <div class="hw-node node-actuator">
+                      <div class="hw-node-header">
+                        <span class="hw-tag">STAGE 03: EMERGENCY CUTOFF</span>
+                        <span class="hw-status text-red">Active Isolation</span>
+                      </div>
+                      <div class="actuator-row">
+                        <div class="act-item">
+                          <span class="act-badge">5V Relay Module</span>
+                          <small>Power Isolation</small>
+                        </div>
+                        <span class="act-arrow">&rarr;</span>
+                        <div class="act-item">
+                          <span class="act-badge badge-red">Pump Shutoff</span>
+                          <small>Immediate Halt</small>
+                        </div>
+                        <span class="act-arrow">&rarr;</span>
+                        <div class="act-item">
+                          <span class="act-badge">Buzzer / LED</span>
+                          <small>Audible Alert</small>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div class="diagram-footer">
+                    <span>Hardware: ESP32 • Flow Sensors • Relays • OLED • RTC • MicroSD</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- PROJECT 03: E-COMMERCE ORDER MANAGEMENT SYSTEM -->
+          <article class="project-card" id="project-ecommerce">
+            <div class="project-grid">
+              
+              <!-- Project Narrative & Information -->
+              <div class="project-info">
+                <div class="project-header-meta">
+                  <span class="project-num">PROJECT 03</span>
+                  <span class="project-category">C++ • Object-Oriented Programming • Systems</span>
+                </div>
+
+                <h3 class="project-title">E-Commerce Management System</h3>
+                <p class="project-tagline">Console-Based Order Processing &amp; Inventory State Machine</p>
+
+                <p class="project-desc">
+                  A modular C++ console application practicing core Object-Oriented Programming principles. Implemented classes, objects, constructors, encapsulation, inheritance, and polymorphism to model product catalogs, customer carts, automated invoice generation, and deterministic order status state transitions.
+                </p>
+
+                <!-- Project Tech Stack -->
+                <div class="project-tech-stack">
+                  <span class="tech-badge">C++</span>
+                  <span class="tech-badge">OOP Principles</span>
+                  <span class="tech-badge">Classes &amp; Objects</span>
+                  <span class="tech-badge">Encapsulation</span>
+                  <span class="tech-badge">File I/O</span>
+                </div>
+
+                <!-- Key Project Features -->
+                <ul class="project-feature-list">
+                  <li>
+                    <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>Robust Encapsulation:</strong> Private data members with validated getter and setter member methods.</span>
+                  </li>
+                  <li>
+                    <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>Inventory Management:</strong> Dynamic stock updating and prevention of over-allocation upon checkout.</span>
+                  </li>
+                  <li>
+                    <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>State Machine Logic:</strong> Structured lifecycle modeling for order confirmation and transaction receipts.</span>
+                  </li>
+                </ul>
+
+                <!-- Action Button -->
+                <div class="project-actions">
+                  <button type="button" class="btn btn-primary" onclick="openProjectModal('ecommerce')">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                    <span>View Class Architecture</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Project Visual Diagram: OOP Class Hierarchy -->
+              <div class="project-visual">
+                <div class="diagram-box">
+                  <div class="diagram-header">
+                    <span class="diagram-title">OOP Class Architecture</span>
+                    <span class="diagram-badge">C++ Model</span>
+                  </div>
+
+                  <div class="oop-matrix-grid">
+                    
+                    <div class="oop-card active-oop">
+                      <div class="oop-card-top">
+                        <span class="oop-tag">CLASS</span>
+                        <h4 class="oop-class-name">Product</h4>
+                      </div>
+                      <ul class="oop-members">
+                        <li><code>id: int</code></li>
+                        <li><code>name: string</code></li>
+                        <li><code>price: double</code></li>
+                        <li><code>stock: int</code></li>
+                      </ul>
+                      <div class="oop-methods">
+                        <span>updateStock()</span>
+                        <span>display()</span>
+                      </div>
+                    </div>
+
+                    <div class="oop-link-horizontal">&darr; &bull; &bull; &bull; &bull; &bull; &darr;</div>
+
+                    <div class="oop-card">
+                      <div class="oop-card-top">
+                        <span class="oop-tag">CLASS</span>
+                        <h4 class="oop-class-name">CustomerCart</h4>
+                      </div>
+                      <ul class="oop-members">
+                        <li><code>cartId: int</code></li>
+                        <li><code>items: vector&lt;Product&gt;</code></li>
+                        <li><code>total: double</code></li>
+                      </ul>
+                      <div class="oop-methods">
+                        <span>addItem()</span>
+                        <span>calculateTotal()</span>
+                      </div>
+                    </div>
+
+                    <div class="oop-link-horizontal">&darr; &bull; &bull; &bull; &bull; &bull; &darr;</div>
+
+                    <div class="oop-card">
+                      <div class="oop-card-top">
+                        <span class="oop-tag">CLASS</span>
+                        <h4 class="oop-class-name">OrderReceipt</h4>
+                      </div>
+                      <ul class="oop-members">
+                        <li><code>orderId: int</code></li>
+                        <li><code>timestamp: string</code></li>
+                        <li><code>status: OrderStatus</code></li>
+                      </ul>
+                      <div class="oop-methods">
+                        <span>generateInvoice()</span>
+                        <span>finalize()</span>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div class="diagram-footer">
+                    <span>OOP Architecture: Classes • Encapsulation • Constructors • State Validation</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- PROJECT 04: COMMUNITY DEVELOPMENT PROJECT -->
+          <article class="project-card" id="project-cybersecurity">
+            <div class="project-grid">
+              
+              <!-- Project Narrative & Information -->
+              <div class="project-info">
+                <div class="project-header-meta">
+                  <span class="project-num">PROJECT 04</span>
+                  <span class="project-category">Community Development • Cybersecurity Education</span>
+                </div>
+
+                <h3 class="project-title">Cybersecurity Awareness Initiative</h3>
+                <p class="project-tagline">Practical Cyber Hygiene &amp; Digital Safety Education for School Students</p>
+
+                <p class="project-desc">
+                  Prepared and delivered comprehensive awareness material for school students on practical cybersecurity topics. Covered phishing identification, password security, Multi-Factor Authentication (MFA), safe browsing practices, online scams prevention, and managing digital footprints.
+                </p>
+
+                <!-- Project Topics -->
+                <div class="topics-cloud">
+                  <span class="topic-chip">Phishing Defense</span>
+                  <span class="topic-chip">Strong Passwords</span>
+                  <span class="topic-chip">MFA Best Practices</span>
+                  <span class="topic-chip">Safe Browsing</span>
+                  <span class="topic-chip">Online Scams Awareness</span>
+                  <span class="topic-chip">Digital Footprints</span>
+                </div>
+
+                <!-- Action Button -->
+                <div class="project-actions">
+                  <a href="#community" class="btn btn-secondary">
+                    <span>Read Community Impact Story</span>
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Community Infographic Box -->
+              <div class="project-visual">
+                <div class="diagram-box">
+                  <div class="diagram-header">
+                    <span class="diagram-title">Curriculum &amp; Outreach Framework</span>
+                    <span class="diagram-badge">Social Impact</span>
+                  </div>
+
+                  <div class="flow-pipeline">
+                    
+                    <div class="pipeline-step">
+                      <div class="step-icon icon-blue">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                      </div>
+                      <div class="step-content">
+                        <span class="step-tag">MODULE 01</span>
+                        <h4 class="step-name">Threat Recognition</h4>
+                        <p class="step-sub">Recognizing deceptive links, fake emails, and spoofed portals</p>
+                      </div>
+                    </div>
+
+                    <div class="pipeline-connector">
+                      <div class="connector-line"></div>
+                      <div class="connector-arrow">▼</div>
+                    </div>
+
+                    <div class="pipeline-step active-step">
+                      <div class="step-icon icon-cyan">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                      </div>
+                      <div class="step-content">
+                        <span class="step-tag">MODULE 02</span>
+                        <h4 class="step-name">Credential Defense &amp; MFA</h4>
+                        <p class="step-sub">Password strength rules, entropy, and two-factor authentication</p>
+                      </div>
+                    </div>
+
+                    <div class="pipeline-connector">
+                      <div class="connector-line"></div>
+                      <div class="connector-arrow">▼</div>
+                    </div>
+
+                    <div class="pipeline-step">
+                      <div class="step-icon icon-green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                      </div>
+                      <div class="step-content">
+                        <span class="step-tag">MODULE 03</span>
+                        <h4 class="step-name">Safe Digital Navigation</h4>
+                        <p class="step-sub">Privacy controls, social media vigilance, and footprint reduction</p>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div class="diagram-footer">
+                    <span>Impact: Practical Cybersecurity Knowledge for High School Students</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 04: MULTIDISCIPLINARY MATRIX ("THINGS I'VE BUILT")              -->
+    <!-- ======================================================================= -->
+    <section class="section ecosystem-section" id="ecosystem" aria-label="Multidisciplinary Matrix Across Software, Hardware, and AI">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="section-badge">
+            <span class="badge-index">04</span>
+            <span class="badge-title">MULTIDISCIPLINARY MATRIX</span>
+          </div>
+          <h2 class="section-title">Things I've <span class="text-gradient">Built &amp; Explored</span></h2>
+          <p class="section-subtitle">
+            An overview of technical disciplines where I have designed, engineered, and deployed working systems.
+          </p>
+        </div>
+
+        <!-- 5-Domain Matrix Grid -->
+        <div class="matrix-grid">
+          
+          <!-- Node 1: Software -->
+          <div class="matrix-node node-highlight">
+            <div class="matrix-header">
+              <span class="matrix-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </span>
+              <span class="matrix-domain">SOFTWARE</span>
+            </div>
+            <h3 class="matrix-title">C / C++ / Python</h3>
+            <p class="matrix-desc">Object-oriented programming, data structures &amp; algorithms, memory management, and deterministic state logic.</p>
+            <div class="matrix-project-link">
+              <span class="matrix-tag">Implemented In:</span>
+              <span class="matrix-project-name">E-Commerce Management System</span>
+            </div>
+          </div>
+
+          <!-- Node 2: Web & Mobile -->
+          <div class="matrix-node">
+            <div class="matrix-header">
+              <span class="matrix-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+              </span>
+              <span class="matrix-domain">MOBILE</span>
+            </div>
+            <h3 class="matrix-title">React Native / Expo</h3>
+            <p class="matrix-desc">Cross-platform mobile UI development, camera integration, API communication, and fluid user interactions.</p>
+            <div class="matrix-project-link">
+              <span class="matrix-tag">Implemented In:</span>
+              <span class="matrix-project-name">ANNADATA Crop App</span>
+            </div>
+          </div>
+
+          <!-- Node 3: AI / ML -->
+          <div class="matrix-node node-highlight">
+            <div class="matrix-header">
+              <span class="matrix-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              </span>
+              <span class="matrix-domain">AI &amp; ML</span>
+            </div>
+            <h3 class="matrix-title">AI &amp; Machine Learning</h3>
+            <p class="matrix-desc">Image-based feature analysis, classification concepts, and translating AI capabilities into practical solutions.</p>
+            <div class="matrix-project-link">
+              <span class="matrix-tag">Implemented In:</span>
+              <span class="matrix-project-name">ANNADATA Disease Diagnosis</span>
+            </div>
+          </div>
+
+          <!-- Node 4: IoT & Hardware -->
+          <div class="matrix-node">
+            <div class="matrix-header">
+              <span class="matrix-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+              </span>
+              <span class="matrix-domain">HARDWARE</span>
+            </div>
+            <h3 class="matrix-title">ESP32 &amp; Sensors</h3>
+            <p class="matrix-desc">Physical computing, multi-point flow sensing, relay actuation, I2C telemetry, and local datalogging.</p>
+            <div class="matrix-project-link">
+              <span class="matrix-tag">Implemented In:</span>
+              <span class="matrix-project-name">Pipeline Leak Localizer</span>
+            </div>
+          </div>
+
+          <!-- Node 5: Database -->
+          <div class="matrix-node">
+            <div class="matrix-header">
+              <span class="matrix-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </span>
+              <span class="matrix-domain">DATABASE</span>
+            </div>
+            <h3 class="matrix-title">PostgreSQL / DBMS</h3>
+            <p class="matrix-desc">Relational entity-relationship design, schema normalization, ACID transaction integrity, and structured SQL querying.</p>
+            <div class="matrix-project-link">
+              <span class="matrix-tag">Implemented In:</span>
+              <span class="matrix-project-name">Database Schemas &amp; Records</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 05: EDUCATION, CERTIFICATES & ACHIEVEMENTS                      -->
+    <!-- ======================================================================= -->
+    <section class="section education-section" id="education" aria-label="Education, Certifications and Academic Journey">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="section-badge">
+            <span class="badge-index">05</span>
+            <span class="badge-title">ACADEMIC &amp; CREDENTIALS</span>
+          </div>
+          <h2 class="section-title">Education &amp; <span class="text-gradient">Academic Record</span></h2>
+          <p class="section-subtitle">
+            A chronological timeline of my academic milestones, degrees, certifications, and hackathon achievements.
+          </p>
+        </div>
+
+        <div class="education-wrapper">
+          
+          <!-- Vertical Education Timeline Left Column -->
+          <div class="timeline">
+            
+            <!-- Milestone 1: University -->
+            <div class="timeline-item current-milestone">
+              <div class="timeline-marker">
+                <span class="timeline-dot"></span>
+                <span class="timeline-pulse"></span>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <span class="timeline-period">2025 — 2029 (Second-Year Student)</span>
+                  <span class="timeline-status-badge">In Progress</span>
+                </div>
+
+                <h3 class="timeline-degree">Bachelor of Technology (B.Tech)</h3>
+                <h4 class="timeline-sub">Computer Science and Engineering (AI and ML)</h4>
+                <p class="timeline-institution">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Lovely Professional University (LPU), Phagwara, Punjab, India
+                </p>
+
+                <!-- Academic Performance Cards -->
+                <div class="academic-scores-grid">
+                  <div class="score-card highlight-card">
+                    <span class="score-label">Cumulative CGPA</span>
+                    <span class="score-value text-accent">8.76 <small>CGPA</small></span>
+                    <span class="score-tag">Consistently Strong</span>
+                  </div>
+                  <div class="score-card">
+                    <span class="score-label">1st Semester</span>
+                    <span class="score-value text-cyan">8.53 <small>TGPA</small></span>
+                    <span class="score-tag">Strong Foundation</span>
+                  </div>
+                  <div class="score-card">
+                    <span class="score-label">2nd Semester</span>
+                    <span class="score-value text-cyan">8.92 <small>TGPA</small></span>
+                    <span class="score-tag">Academic Excellence</span>
+                  </div>
+                </div>
+
+                <p class="timeline-desc">
+                  Core coursework: Data Structures &amp; Algorithms, Object-Oriented Programming in C++, Computer Networks, Operating Systems, Software Engineering, Database Management Systems, and Machine Learning Fundamentals.
+                </p>
+              </div>
+            </div>
+
+            <!-- Milestone 2: Senior Secondary (Class 12) -->
+            <div class="timeline-item">
+              <div class="timeline-marker">
+                <span class="timeline-dot"></span>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <span class="timeline-period">Class XII — 2025</span>
+                  <span class="timeline-status-badge completed-badge">Completed</span>
+                </div>
+
+                <h3 class="timeline-degree">Senior Secondary Certificate (Class 12)</h3>
+                <h4 class="timeline-sub">Physics, Chemistry, Mathematics (PCM Stream)</h4>
+                <p class="timeline-institution">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Army Public School, Pithoragarh, Uttarakhand
+                </p>
+
+                <div class="score-card-inline">
+                  <span class="score-label">Class 12 Board Score:</span>
+                  <span class="score-badge">70% (PCM Stream)</span>
+                </div>
+
+                <p class="timeline-desc">
+                  Developed strong mathematical problem-solving skills, analytical thinking, and physics foundations.
+                </p>
+              </div>
+            </div>
+
+            <!-- Milestone 3: Secondary (Class 10) -->
+            <div class="timeline-item">
+              <div class="timeline-marker">
+                <span class="timeline-dot"></span>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <span class="timeline-period">Class X — 2023</span>
+                  <span class="timeline-status-badge completed-badge">Completed</span>
+                </div>
+
+                <h3 class="timeline-degree">Secondary School Certificate (Class 10)</h3>
+                <h4 class="timeline-sub">General Academics &amp; Sciences</h4>
+                <p class="timeline-institution">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Army Public School, Pithoragarh, Uttarakhand
+                </p>
+
+                <div class="score-card-inline">
+                  <span class="score-label">Class 10 Board Score:</span>
+                  <span class="score-badge text-green">85% Aggregate</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Sidebar: Certifications & Achievements -->
+          <div class="education-sidebar">
+            
+            <!-- Certifications Card -->
+            <div class="cert-panel">
+              <div class="cert-panel-header">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                <h3 class="cert-panel-title">Certifications</h3>
+              </div>
+
+              <div class="cert-list">
+                <div class="cert-item">
+                  <div class="cert-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  </div>
+                  <div class="cert-details">
+                    <h4 class="cert-name">Building with AI</h4>
+                    <span class="cert-issuer">Saylor Academy</span>
+                  </div>
+                </div>
+
+                <div class="cert-item">
+                  <div class="cert-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  </div>
+                  <div class="cert-details">
+                    <h4 class="cert-name">Introduction to AI</h4>
+                    <span class="cert-issuer">Infosys</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Achievements Card -->
+            <div class="achievement-card">
+              <span class="achievement-badge">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.45 1-1 1H7.5a1.5 1.5 0 0 0 0 3h9a1.5 1.5 0 0 0 0-3H15c-.55 0-1-.45-1-1v-2.34c3.42-.77 6-3.83 6-7.66V3H4v4c0 3.83 2.58 6.89 6 7.66z"></path></svg>
+                HACKATHON PARTICIPATION
+              </span>
+              <h4 class="achievement-title">Smart India Hackathon (SIH)</h4>
+              <p class="achievement-desc">
+                Participated in the Smart India Hackathon (SIH), gaining practical experience in collaborative problem-solving for real-world government and industry problem statements.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 06: TRAINING & LEARNING ROADMAP                                 -->
+    <!-- ======================================================================= -->
+    <section class="section journey-section" id="journey" aria-label="Current Learning Journey and Development Roadmap">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="section-badge">
+            <span class="badge-index">06</span>
+            <span class="badge-title">CONTINUOUS GROWTH</span>
+          </div>
+          <h2 class="section-title">Currently Becoming <span class="text-gradient">Better At</span></h2>
+          <p class="section-subtitle">
+            An evolving training roadmap — consistently practicing, building, and expanding technical depth.
+          </p>
+        </div>
+
+        <!-- 5-Stage Learning Roadmap -->
+        <div class="journey-grid">
+          
+          <!-- Stage 1 -->
+          <div class="journey-card">
+            <div class="journey-top">
+              <span class="journey-index">01</span>
+              <span class="journey-badge">OOP IN C++</span>
+            </div>
+            <h3 class="journey-title">Object-Oriented C++</h3>
+            <h4 class="journey-sub">Classes &amp; Structures</h4>
+            <p class="journey-desc">
+              Practicing classes, objects, constructors, encapsulation, inheritance, polymorphism, memory safety, and modular system design.
+            </p>
+            <div class="journey-status">
+              <span class="status-live-dot"></span>
+              <span>Active Hands-On Practice</span>
+            </div>
+          </div>
+
+          <!-- Stage 2 -->
+          <div class="journey-card highlight-journey">
+            <div class="journey-top">
+              <span class="journey-index">02</span>
+              <span class="journey-badge">ALGORITHMS</span>
+            </div>
+            <h3 class="journey-title">Data Structures</h3>
+            <h4 class="journey-sub">DSA Problem Solving</h4>
+            <p class="journey-desc">
+              Practicing arrays, linked lists, stacks, queues, trees, graphs, searching, sorting, recursion, and time/space complexity analysis.
+            </p>
+            <div class="journey-status">
+              <span class="status-live-dot"></span>
+              <span>Daily Problem Solving Routine</span>
+            </div>
+          </div>
+
+          <!-- Stage 3 -->
+          <div class="journey-card">
+            <div class="journey-top">
+              <span class="journey-index">03</span>
+              <span class="journey-badge">WEB &amp; MOBILE</span>
+            </div>
+            <h3 class="journey-title">App Development</h3>
+            <h4 class="journey-sub">React Native &amp; Web</h4>
+            <p class="journey-desc">
+              Building responsive user interfaces with semantic HTML5, modern CSS3, JavaScript, React Native, Expo, and REST API integration.
+            </p>
+            <div class="journey-status">
+              <span class="status-live-dot"></span>
+              <span>UI/UX &amp; API Integration</span>
+            </div>
+          </div>
+
+          <!-- Stage 4 -->
+          <div class="journey-card">
+            <div class="journey-top">
+              <span class="journey-index">04</span>
+              <span class="journey-badge">DEV TOOLS</span>
+            </div>
+            <h3 class="journey-title">Workflow &amp; Tools</h3>
+            <h4 class="journey-sub">Git &amp; Networking</h4>
+            <p class="journey-desc">
+              Gaining hands-on experience in Git version control, collaborative GitHub workflows, VS Code environments, and Cisco Packet Tracer.
+            </p>
+            <div class="journey-status">
+              <span class="status-live-dot"></span>
+              <span>Daily Workflow Standard</span>
+            </div>
+          </div>
+
+          <!-- Stage 5 -->
+          <div class="journey-card highlight-journey">
+            <div class="journey-top">
+              <span class="journey-index">05</span>
+              <span class="journey-badge">AI / ML</span>
+            </div>
+            <h3 class="journey-title">Machine Learning</h3>
+            <h4 class="journey-sub">AI Fundamentals</h4>
+            <p class="journey-desc">
+              Deepening understanding of core machine learning algorithms, model evaluation metrics, image classification concepts, and practical deployment.
+            </p>
+            <div class="journey-status">
+              <span class="status-live-dot"></span>
+              <span>Core Specialization Track</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 07: COMMUNITY OUTREACH & REAL-WORLD ENGAGEMENT                  -->
+    <!-- ======================================================================= -->
+    <section class="section community-section" id="community" aria-label="Community Engagement and Cyber Awareness Initiative">
+      <div class="container">
+        
+        <div class="community-card">
+          <div class="community-grid">
+            
+            <div class="community-content">
+              <div class="community-tag-row">
+                <span class="badge-blue">COMMUNITY INITIATIVE</span>
+                <span class="badge-subtle">Digital Safety Education</span>
+              </div>
+
+              <h2 class="community-heading">
+                Cybersecurity Awareness for <span class="text-gradient">High School Students</span>
+              </h2>
+
+              <div class="community-text">
+                <p>
+                  As part of my community development initiative, I prepared and delivered practical cybersecurity awareness workshops for school students, helping young digital users develop essential cyber hygiene habits.
+                </p>
+                <p>
+                  The curriculum was designed around real-world scenarios that students encounter every day — from social engineering scams and deceptive links to account security and digital identity management.
+                </p>
+              </div>
+
+              <div class="impact-pillars">
+                <div class="pillar-item">
+                  <span class="pillar-num">01</span>
+                  <div class="pillar-info">
+                    <h4 class="pillar-title">Practical Cyber Hygiene</h4>
+                    <p class="pillar-desc">Demonstrating how multi-factor authentication (MFA) and strong password policies protect personal accounts.</p>
+                  </div>
+                </div>
+                <div class="pillar-item">
+                  <span class="pillar-num">02</span>
+                  <div class="pillar-info">
+                    <h4 class="pillar-title">Phishing &amp; Scam Prevention</h4>
+                    <p class="pillar-desc">Teaching students how to spot suspicious email headers, URL spoofs, and social engineering tricks.</p>
+                  </div>
+                </div>
+                <div class="pillar-item">
+                  <span class="pillar-num">03</span>
+                  <div class="pillar-info">
+                    <h4 class="pillar-title">Digital Footprint Awareness</h4>
+                    <p class="pillar-desc">Explaining the long-term impact of public digital traces, data privacy, and safe online communication.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="community-visual">
+              <div class="community-box">
+                <div class="c-box-header">
+                  <svg class="icon-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                  <span>Workshop Topics</span>
+                </div>
+
+                <div class="c-modules-list">
+                  <div class="c-module">
+                    <span class="c-icon">&bull;</span>
+                    <div>
+                      <strong>Phishing &amp; Social Engineering:</strong> How deceptive links and spoofed sites operate.
+                    </div>
+                  </div>
+                  <div class="c-module">
+                    <span class="c-icon">&bull;</span>
+                    <div>
+                      <strong>Password Security &amp; MFA:</strong> Generating high-entropy passphrases and enabling 2FA.
+                    </div>
+                  </div>
+                  <div class="c-module">
+                    <span class="c-icon">&bull;</span>
+                    <div>
+                      <strong>Safe Browsing &amp; Scams:</strong> Evaluating HTTPS certificates and avoiding malicious downloads.
+                    </div>
+                  </div>
+                  <div class="c-module">
+                    <span class="c-icon">&bull;</span>
+                    <div>
+                      <strong>Digital Footprints:</strong> Managing privacy settings and protecting sensitive personal data.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="c-box-footer">
+                  <span>Educational Initiative • Grounded in Student Safety &amp; Awareness</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 08: CONTACT & LET'S CONNECT                                     -->
+    <!-- ======================================================================= -->
+    <section class="section contact-section" id="contact" aria-label="Contact and Social Links">
+      <div class="container">
+        
+        <div class="contact-card">
+          <div class="contact-grid">
+            
+            <!-- Contact Left: Call to Action & Info -->
+            <div class="contact-info">
+              <div class="section-badge">
+                <span class="badge-index">07</span>
+                <span class="badge-title">GET IN TOUCH</span>
+              </div>
+
+              <h2 class="contact-title">Have an idea worth <span class="text-gradient">building?</span></h2>
+              
+              <p class="contact-sub">
+                I'm always interested in learning, collaborating on meaningful engineering projects, exploring innovative ideas, and discussing technology.
+              </p>
+
+              <!-- Verified Live Direct Contact Channels -->
+              <div class="contact-channels">
+                
+                <!-- Email Channel Card with Direct mailto: -->
+                <div class="channel-card">
+                  <a href="mailto:jiya74750@gmail.com" class="channel-icon" title="Send Email to Jiya Suteri">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                  </a>
+                  <div class="channel-details">
+                    <span class="channel-label">Email</span>
+                    <a href="mailto:jiya74750@gmail.com" class="channel-link">jiya74750@gmail.com</a>
+                  </div>
+                  <a href="mailto:jiya74750@gmail.com" class="btn btn-xs btn-outline">Send Email</a>
+                </div>
+
+                <!-- GitHub Channel Card -->
+                <div class="channel-card">
+                  <a href="https://github.com/JiyaSuteri" target="_blank" rel="noopener noreferrer" class="channel-icon" title="Visit Jiya Suteri GitHub">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                  <div class="channel-details">
+                    <span class="channel-label">GitHub</span>
+                    <a href="https://github.com/JiyaSuteri" target="_blank" rel="noopener noreferrer" class="channel-link">github.com/JiyaSuteri</a>
+                  </div>
+                  <a href="https://github.com/JiyaSuteri" target="_blank" rel="noopener noreferrer" class="btn btn-xs btn-outline">Visit</a>
+                </div>
+
+                <!-- LinkedIn Channel Card -->
+                <div class="channel-card">
+                  <a href="https://www.linkedin.com/in/jiya-suteri" target="_blank" rel="noopener noreferrer" class="channel-icon" title="Connect on LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                  </a>
+                  <div class="channel-details">
+                    <span class="channel-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/jiya-suteri" target="_blank" rel="noopener noreferrer" class="channel-link">linkedin.com/in/jiya-suteri</a>
+                  </div>
+                  <a href="https://www.linkedin.com/in/jiya-suteri" target="_blank" rel="noopener noreferrer" class="btn btn-xs btn-outline">Connect</a>
+                </div>
+
+                <!-- Location -->
+                <div class="channel-card">
+                  <div class="channel-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  </div>
+                  <div class="channel-details">
+                    <span class="channel-label">Location</span>
+                    <span class="channel-val">Punjab, India (LPU Campus)</span>
+                  </div>
+                  <span class="badge-subtle">IST (UTC+5:30)</span>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Contact Right: Interactive Message Composer Form with Direct mailto: Handler -->
+            <div class="contact-form-wrap">
+              <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+                <h3 class="form-title">Send a Direct Message</h3>
+                <p class="form-sub">Opens your default email client with your pre-structured message data addressed to jiya74750@gmail.com.</p>
+
+                <div class="form-group">
+                  <label for="senderName" class="form-label">Your Name <span class="req">*</span></label>
+                  <input type="text" id="senderName" class="form-input" placeholder="e.g. Alex Johnson" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail" class="form-label">Your Email <span class="req">*</span></label>
+                  <input type="email" id="senderEmail" class="form-input" placeholder="e.g. alex@example.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="msgSubject" class="form-label">Subject <span class="req">*</span></label>
+                  <input type="text" id="msgSubject" class="form-input" placeholder="e.g. Project Collaboration / Student Inquiry" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="msgBody" class="form-label">Message <span class="req">*</span></label>
+                  <textarea id="msgBody" class="form-textarea" rows="4" placeholder="Hello Jiya, I would love to connect regarding..." required></textarea>
+                </div>
+
+                <!-- Form Action Buttons -->
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-block">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    <span>Send Message (Email Client)</span>
+                  </button>
+                  <button type="button" class="btn btn-secondary btn-block" onclick="copyDraftMessage()">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    <span>Copy Message to Clipboard</span>
+                  </button>
+                </div>
+
+                <div class="form-notice" id="formNotice" aria-live="polite"></div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================= -->
+  <!-- FOOTER                                                                    -->
+  <!-- ========================================================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-content">
+      
+      <div class="footer-left">
+        <a href="#hero" class="footer-logo">JIYA<span class="brand-accent">.</span></a>
+        <p class="footer-tagline">
+          Second-Year B.Tech CSE (AI &amp; ML) Student • Lovely Professional University
+        </p>
+        <p class="footer-meta">
+          Crafted with semantic HTML5, modern CSS3, and vanilla JavaScript. Zero heavy libraries.
+        </p>
+      </div>
+
+      <div class="footer-nav">
+        <div class="f-col">
+          <span class="f-title">Navigation</span>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#ecosystem">Matrix</a>
+        </div>
+        <div class="f-col">
+          <span class="f-title">Academics</span>
+          <a href="#education">Education</a>
+          <a href="#journey">Learning Journey</a>
+          <a href="#community">Community Project</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="Back to top of page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+          <span>Top</span>
+        </button>
+        <div class="copyright-text">
+          &copy; 2026 Jiya Suteri. All rights reserved.
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- ACCESSIBLE INTERACTIVE MODALS                                             -->
+  <!-- ========================================================================= -->
+
+  <!-- Modal 1: Project Deep-Dive Architecture Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-badge-row">
+          <span class="modal-badge" id="modalCategory">Architecture Details</span>
+          <span class="modal-status" id="modalTag">Technical Deep-Dive</span>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeProjectModal()" aria-label="Close dialog">&times;</button>
+      </div>
+      
+      <div class="modal-body" id="modalContent">
+        <!-- Injected via JavaScript -->
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" onclick="closeProjectModal()">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Dedicated Resume Viewer & Download Modal -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card modal-card-lg">
+      <div class="modal-header">
+        <div class="modal-badge-row">
+          <span class="modal-badge">Official Resume</span>
+          <span class="modal-status">Jiya Suteri • B.Tech CSE (AI &amp; ML)</span>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeResumeModal()" aria-label="Close dialog">&times;</button>
+      </div>
+      
+      <div class="modal-body">
+        <div class="resume-view">
+          
+          <!-- Resume Header -->
+          <div class="resume-header">
+            <h2 class="resume-name">Jiya Suteri</h2>
+            <div class="resume-contact-bar">
+              <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jiya-suteri" target="_blank" rel="noopener noreferrer">linkedin.com/in/jiya-suteri</a></span>
+              <span><strong>Email:</strong> <a href="mailto:jiya74750@gmail.com">jiya74750@gmail.com</a></span>
+              <span><strong>GitHub:</strong> <a href="https://github.com/JiyaSuteri" target="_blank" rel="noopener noreferrer">github.com/JiyaSuteri</a></span>
+            </div>
+          </div>
+
+          <!-- Resume Skills -->
+          <div class="resume-block">
+            <h3 class="resume-block-title">Skills</h3>
+            <div class="resume-skill-row"><span class="resume-skill-label">Languages:</span> <span class="resume-skill-val">C, C++, Python</span></div>
+            <div class="resume-skill-row"><span class="resume-skill-label">Web:</span> <span class="resume-skill-val">HTML, CSS, JavaScript</span></div>
+            <div class="resume-skill-row"><span class="resume-skill-label">Databases:</span> <span class="resume-skill-val">PostgreSQL, DBMS</span></div>
+            <div class="resume-skill-row"><span class="resume-skill-label">Tools/Platforms:</span> <span class="resume-skill-val">VS Code, Git, GitHub, Cisco Packet Tracer</span></div>
+            <div class="resume-skill-row"><span class="resume-skill-label">Core Concepts:</span> <span class="resume-skill-val">Data Structures &amp; Algorithms, OOP, Computer Networks, Operating Systems, Software Engineering</span></div>
+            <div class="resume-skill-row"><span class="resume-skill-label">Development:</span> <span class="resume-skill-val">React Native, Expo, API Integration</span></div>
+            <div class="resume-skill-row"><span class="resume-skill-label">Hardware/Embedded:</span> <span class="resume-skill-val">ESP32, Sensors, Embedded Systems</span></div>
+            <div class="resume-skill-row"><span class="resume-skill-label">AI/ML:</span> <span class="resume-skill-val">Artificial Intelligence, Machine Learning Fundamentals</span></div>
+          </div>
+
+          <!-- Resume Projects -->
+          <div class="resume-block">
+            <h3 class="resume-block-title">Projects</h3>
+            
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">ANNADATA — Crop Disease Detection Application</span>
+              </div>
+              <ul class="resume-bullets">
+                <li>Developed a mobile application for crop disease detection using image-based analysis.</li>
+                <li>Integrated API communication for processing and retrieving detection-related information.</li>
+                <li><strong>Tech:</strong> React Native, Expo, JavaScript, API Integration</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">Smart Pipeline Leak Localizer</span>
+              </div>
+              <ul class="resume-bullets">
+                <li>Developed an ESP32-based pipeline monitoring system to detect water leakage using multiple flow sensors.</li>
+                <li>Implemented automatic pump shutoff via a relay module when leakage is detected.</li>
+                <li>Integrated an OLED display, buzzer/LED alerts, and an RTC with microSD for data logging.</li>
+                <li><strong>Tech:</strong> ESP32, C/C++, Flow Sensors, OLED, Relay, RTC, MicroSD</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">Community Development Project — Cybersecurity Awareness</span>
+              </div>
+              <ul class="resume-bullets">
+                <li>Prepared and delivered awareness material for school students on practical cybersecurity topics.</li>
+                <li>Covered phishing, password security, MFA, safe browsing, online scams, and digital footprints.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Resume Training -->
+          <div class="resume-block">
+            <h3 class="resume-block-title">Training</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">Data Structures &amp; Algorithms</span>
+              </div>
+              <ul class="resume-bullets">
+                <li>Practicing arrays, linked lists, stacks, queues, trees, graphs, searching, sorting, and recursion.</li>
+              </ul>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">Object-Oriented Programming in C++</span>
+              </div>
+              <ul class="resume-bullets">
+                <li>Practicing classes, objects, constructors, encapsulation, inheritance, and polymorphism.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Resume Certificates -->
+          <div class="resume-block">
+            <h3 class="resume-block-title">Certificates</h3>
+            <ul class="resume-bullets">
+              <li><strong>Building with AI</strong> — Saylor Academy</li>
+              <li><strong>Introduction to AI</strong> — Infosys</li>
+            </ul>
+          </div>
+
+          <!-- Resume Achievements -->
+          <div class="resume-block">
+            <h3 class="resume-block-title">Achievements</h3>
+            <ul class="resume-bullets">
+              <li>Participated in <strong>Smart India Hackathon (SIH)</strong>, gaining experience in collaborative problem-solving for real-world problem statements.</li>
+              <li>Practiced Data Structures &amp; Algorithms and Object-Oriented Programming in C++, with hands-on Git/GitHub experience.</li>
+            </ul>
+          </div>
+
+          <!-- Resume Education -->
+          <div class="resume-block" style="margin-bottom: 0;">
+            <h3 class="resume-block-title">Education</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">Lovely Professional University</span>
+                <span class="resume-entry-date">2025–2029</span>
+              </div>
+              <div class="resume-entry-sub">Bachelor of Technology - Computer Science and Engineering (AI and ML) &bull; CGPA: 8.76</div>
+              <small style="color: #64748B;">Phagwara, Punjab</small>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">Army Public School</span>
+                <span class="resume-entry-date">2025</span>
+              </div>
+              <div class="resume-entry-sub">Class XII — PCM &bull; Percentage: 70%</div>
+              <small style="color: #64748B;">Pithoragarh, Uttarakhand</small>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <span class="resume-entry-title">Army Public School</span>
+                <span class="resume-entry-date">2023</span>
+              </div>
+              <div class="resume-entry-sub">Class X &bull; Percentage: 85%</div>
+              <small style="color: #64748B;">Pithoragarh, Uttarakhand</small>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="assets/Jiya_Suteri_Resume.docx" download="Jiya_Suteri_Resume.docx" class="btn btn-primary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span>Download Resume (.docx)</span>
+        </a>
+        <button type="button" class="btn btn-secondary" onclick="window.print()">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+          <span>Print / PDF</span>
+        </button>
+        <button type="button" class="btn btn-ghost" onclick="closeResumeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
